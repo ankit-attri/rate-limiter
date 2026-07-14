@@ -102,6 +102,14 @@ lb.AllowN(10)                     // expensive endpoint
 lb.AllowN(float64(len(payload)))  // one token per byte
 ```
 
+## Examples
+
+- Runnable demo: `go run ./examples/demo` — burst/deny, refill, per-key, and
+  weighted costs printed live.
+- Godoc examples: see `tokenbucket/example_test.go`; run them with
+  `go test -run Example -v ./tokenbucket/`. They also render on the package's
+  pkg.go.dev page.
+
 ## Develop
 
 ```
